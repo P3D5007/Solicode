@@ -46,13 +46,13 @@
         <section>
             <h2>A preview of your list</h2>
             <div class="cards movie-cards">
-                <?php foreach ($movies as $movie): ?>
+                <?php foreach (is_array($movies) ? $movies : [] as $movie): ?>
                 <article class="card">
-                    <img class="movie-cover-thumb" src="<?= htmlspecialchars((string) $movie["poster"], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars((string) $movie["title"], ENT_QUOTES, 'UTF-8') ?> movie poster">
-                    <p class="movie-credit">Poster from <a href="<?= htmlspecialchars((string) $movie["poster_credit_url"], ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars((string) $movie["poster_credit"], ENT_QUOTES, 'UTF-8') ?></a></p>
-                    <h3><a class="movie-link" href="<?= htmlspecialchars((string) $movie["link"], ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars((string) $movie["title"], ENT_QUOTES, 'UTF-8') ?></a></h3>
-                    <p><?= htmlspecialchars((string) $movie["genre"], ENT_QUOTES, 'UTF-8') ?>, <?= (int) $movie["year"] ?></p>
-                    <p class="<?= htmlspecialchars((string) $movie["status"], ENT_QUOTES, 'UTF-8') ?>"><?= $movie["status"] === "watched" ? "Watched" : "To watch" ?></p>
+                    <img class="movie-cover-thumb" src="<?= $movie["poster"] ?>" alt="<?= $movie["title"] ?> movie poster">
+                    <p class="movie-credit">Poster from <a href="<?= $movie["poster_credit_url"] ?>"><?= $movie["poster_credit"] ?></a></p>
+                    <h3><a class="movie-link" href="<?= $movie["link"] ?>"><?= $movie["title"] ?></a></h3>
+                    <p><?= $movie["genre"] ?>, <?= $movie["year"] ?></p>
+                    <p class="<?= $movie["status"] ?>"><?= $movie["status"] === "watched" ? "Watched" : "To watch" ?></p>
                 </article>
                 <?php endforeach; ?>
             </div>

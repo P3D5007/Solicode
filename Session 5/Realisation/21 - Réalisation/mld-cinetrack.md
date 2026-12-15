@@ -57,10 +57,3 @@
 |---|---|
 | `id_film` (PK, FK) | Référence vers FILM |
 | `id_genre` (PK, FK) | Référence vers GENRE |
-
-## Cardinalités
-
-- Un UTILISATEUR possède 0 à plusieurs entrées dans LISTE_FILM.
-- Chaque FILM peut apparaître dans 0 à plusieurs entrées de LISTE_FILM.
-- Chaque entrée de LISTE_FILM appartient à un UTILISATEUR, référence un FILM et utilise un STATUT_LISTE.
-- Un FILM peut avoir plusieurs GENRE, et un GENRE peut concerner plusieurs FILM.

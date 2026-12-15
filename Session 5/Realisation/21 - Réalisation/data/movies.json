@@ -7,7 +7,7 @@
         "poster": "https://image.tmdb.org/t/p/original/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg",
         "poster_credit": "The Movie Database",
         "poster_credit_url": "https://www.themoviedb.org/movie/27205-inception",
-        "link": "inception.html"
+        "link": "movies/inception.html"
     },
     {
         "title": "Cyberpunk: Edgerunners II",
@@ -17,7 +17,7 @@
         "poster": "https://image.tmdb.org/t/p/original/v3JuB15WybKmxDeT1hWdK3j6eSJ.jpg",
         "poster_credit": "The Movie Database",
         "poster_credit_url": "https://www.themoviedb.org/tv/105248-cyberpunk-edgerunners",
-        "link": "cyberpunk-edgerunners-2.html"
+        "link": "movies/cyberpunk-edgerunners-2.html"
     },
     {
         "title": "Avengers: Doomsday",

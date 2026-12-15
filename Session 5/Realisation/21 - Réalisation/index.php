@@ -1,7 +1,19 @@
 <?php
 
-require_once __DIR__ . '/fonctions.php';
+function get_movies()
+{
+    $file = __DIR__ . '/data/movies.json';
+
+    if (!file_exists($file)) {
+        return 'pas de fichier';
+    }
+
+    $content = file_get_contents($file);
+    $movies = json_decode($content, true);
+
+    return $movies;
+}
 
 $movies = get_movies();
 
-require __DIR__ . '/index-template.php';
+require 'index-template.php';
