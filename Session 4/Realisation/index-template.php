@@ -46,7 +46,7 @@
         <section>
             <h2>A preview of your list</h2>
             <div class="cards movie-cards">
-                <?php foreach ($movies as $movie): ?>
+                <?php foreach ($movies ?? [] as $movie): ?>
                 <article class="card">
                     <img class="movie-cover-thumb" src="<?= $movie["poster"] ?>" alt="<?= $movie["title"] ?> movie poster">
                     <p class="movie-credit"><?= $movie["poster_credit"] ?></p>
